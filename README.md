@@ -22,7 +22,7 @@ para que pueda descargar fácilmente sus canciones favoritas de YouTube en forma
    (Marca la opción ✅ “Add Python to PATH” durante la instalación.)
 2. Descarga este repositorio:
    ```bash
-   git clone https://github.com/MAIKJUNIO/descargador_toño.git
+   git clone https://github.com/MAIKJUNIO/descargador_to-o.git
 
 
 ## 🪄 Instalación y uso
@@ -40,7 +40,7 @@ python instalador_toño.py
 ### 🐧 En Linux:
 
 ```perl
-git clone https://github.com/MAIKJUNIOdescargador_toño.git
+git clone https://github.com/MAIKJUNIOdescargador_to-o.git
 cd descargador_tono
 python3 instalador_toño.py
 ```
